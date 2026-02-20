@@ -1,0 +1,168 @@
+ <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio | Desarrollador Web</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --card: #16161a;
+            --accent: #00d4ff;
+            --text: #ffffff;
+            --text-dim: #a0a0a0;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Encabezado / Perfil */
+        header {
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(45deg, var(--accent), #0055ff);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            font-weight: bold;
+        }
+
+        h1 { margin: 0; font-size: 2.5rem; letter-spacing: -1px; }
+        p.subtitle { color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: 0.9rem; }
+
+        /* Sección de Proyectos */
+        .section-title {
+            margin-top: 80px;
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            font-size: 1.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        /* Tarjeta de Proyecto */
+        .project-card {
+            background: var(--card);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--accent);
+            box-shadow: 0 10px 30px rgba(0, 212, 255, 0.1);
+        }
+
+        .project-img {
+            height: 180px;
+            background: #25252b;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+        }
+
+        .project-info { padding: 25px; }
+        .project-info h3 { margin: 0 0 10px 0; color: var(--accent); }
+        .project-info p { color: var(--text-dim); font-size: 0.9rem; margin-bottom: 20px; }
+
+        .tag {
+            background: rgba(0, 212, 255, 0.1);
+            color: var(--accent);
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            margin-right: 5px;
+        }
+
+        /* Botón */
+        .btn-view {
+            display: inline-block;
+            text-decoration: none;
+            color: var(--bg);
+            background: var(--accent);
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 100px 0 40px;
+            color: var(--text-dim);
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="profile-img">JD</div> <h1>Tu Nombre</h1>
+            <p class="subtitle">Junior Web Developer</p>
+            <p style="color: var(--text-dim); max-width: 500px; margin: 20px auto;">
+                Apasionado por crear experiencias digitales interactivas, código limpio y diseños modernos.
+            </p>
+        </header>
+
+        <h2 class="section-title">Proyectos Destacados</h2>
+        
+        <div class="grid">
+            <div class="project-card">
+                <div class="project-img">🔢</div>
+                <div class="project-info">
+                    <span class="tag">HTML</span> <span class="tag">CSS</span> <span class="tag">JS</span>
+                    <h3>Calculadora Científica Pro</h3>
+                    <p>Herramienta avanzada con diseño Glassmorphism, historial dinámico y funciones matemáticas reales.</p>
+                    <a href="#" class="btn-view">Ver Proyecto</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-img">🎨</div>
+                <div class="project-info">
+                    <span class="tag">CSS Grid</span> <span class="tag">Design</span>
+                    <h3>Landing Page Elegante</h3>
+                    <p>Diseño de página de aterrizaje responsiva con efectos de animación y tipografía moderna.</p>
+                    <a href="#" class="btn-view">Ver Proyecto</a>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            © 2026 - Desarrollado con JavaScript por Tu Nombre
+        </footer>
+    </div>
+
+</body>
+</html>
